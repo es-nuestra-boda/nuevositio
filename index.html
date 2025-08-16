@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>INTRODUCCIÓN AL HTML</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+          <img src="ISLAS GRIEGAS.jpg" alt="Logo del sitio" />
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+    </header>
+
+
+    <h1>Este es un encabezado h1, el más importante</h1>
+    <a href="#ofertaeducativa">Oferta educativa</a>
+    <h2>Este es un encabezado h2, el siguiente en importancia</h2>
+    <h3>Este es un encabezado h3, mitad de importancia</h3>
+    <h4>Encabezado</h4>
+    <h5>Encabezado</h5>
+    <h6>Encabezado</h6>
+    <p>Este es un párrafo, aquí puedes escribir tanto como quieras</p>
+    <p>Este es un <strong> párrafo</strong>, aqui <em> puedes escribir </em> tanto <mark> como quieras</mark></p>
+    <ol>
+        <li>Elemento de la lista ordenada 1</li>
+        <li>Elemento de la lista ordenada 2</li>
+    </ol>
+    <ul>
+        <li>Elemento de la lista desordenada 1</li>
+        <li>Elemento de la lista desordenada 2</li>
+    </ul>
+
+    <a href="https://unidemex.edu.mx/" target="_blank">Visita la página de UME</a>
+    <h3 id="ofertaeducativa">Oferta educativa</h3>
+    <img src="imagen1.jpg" alt="Descripción de la imagen" width="100%" height="100%">
+    <video src="video1.mp4" width="100%" height="100%" controls></video>
+    
+    <table>
+        <tr>
+            <th>NOMBRE</th>
+            <th>EMAIL</th>
+        </tr>
+        <tr>
+            <td>Juan</td>
+            <td>juan@example.com</td>
+        </tr>
+        <tr>
+            <td>María</td>
+            <td>maria@example.com</td>
+        </tr>
+    </table>
+    <div>
+    <form action="">
+        <label for="name">Nombre</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="number">Teléfono</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="cars">Elige un coche</label><br>
+        <select name="cars" id="cars">
+        <option value="volvo">Volvo</option>
+        <option value="chevrolet">Chevrolet</option>
+        <option value="nissan">Nissan</option>
+        </select><br>
+        <input type="submit" value="Enviar">
+    </form>
+
+    <button type="button" onclick="alert(Hola mundo)">Haz clic aquí</button>
+    </div>  
+    
+    <iframe class="youtube" width="560" height="315" src="https://www.youtube.com/embed/yu7EHJjumwI?si=aS4JjOCYPgnzcA_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+    <p id="mensaje">Bienvenido a mi página</p>
+    <button onclick="cambiarMensaje()">Haz clic</button>
+
+<h2>Formulario de contacto</h2>
+  <input type="text" id="nombre" placeholder="Escribe tu nombre">
+  <button onclick="saludar()">Enviar</button>
+  <p id="resultado"></p>
+
+<script src="script.js"></script>
+
+<footer>
+    <p>2025 Mi Empresa | Todos los derechos reservados</p>
+    <p>Contacto: contacto@miempresa.com</p>
+  </footer>
+
+</body>
+</html>
